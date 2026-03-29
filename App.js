@@ -23,7 +23,7 @@ export default function App() {
 
   // ⚠️ TODO: REPLACE THIS IP WITH YOUR REAL ONE!
   // Run 'ipconfig getifaddr en0' in terminal to find it.
-  const SERVER_URL = 'http://10.231.57.1:8080/api/hazards'; 
+  const SERVER_URL = 'http://192.168.1.32:8080/api/hazards'; 
 
   useEffect(() => {
     (async () => {
